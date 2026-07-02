@@ -9,10 +9,10 @@ const SideBar = () => {
                         <NavLink className="nav-link" to="/">Click me</NavLink>
                     </li>
                     <li>
-                        <NavLink className="nav-link" to="/featured-veil">Click me too</NavLink>
+                        <NavLink className="nav-link" to="/featured-banner">Click me too</NavLink>
                     </li>
                     <li>
-                        <NavLink className="nav-link" to="/weapon-veil">Click me as well</NavLink>
+                        <NavLink className="nav-link" to="/weapon-banner">Click me as well</NavLink>
                     </li>
                 </ul>
             </div>

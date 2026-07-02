@@ -68,7 +68,7 @@ function App() {
             />
           } 
         />
-        <Route path="/featured-veil" 
+        <Route path="/featured-banner" 
           element={
             <Featured
               handleRateDistribution={handleRateDistribution}
@@ -77,7 +77,7 @@ function App() {
             />
           } 
         />
-        <Route path="/weapon-veil" 
+        <Route path="/weapon-banner" 
           element={
             <Weapon
               handleRateDistribution={handleRateDistribution}
