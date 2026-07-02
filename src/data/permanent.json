@@ -1,0 +1,72 @@
+[
+    { 
+        "id": "1", 
+        "name": "Character 01", 
+        "rarity": 5, 
+        "image": "/images/Character 01", 
+        "rate": 0 
+    },
+    { 
+        "id": "2", 
+        "name": "Character 02", 
+        "rarity": 4, 
+        "image": "/images/Character 02", 
+        "rate": 0 
+    },
+    { 
+        "id": "3", 
+        "name": "Character 03", 
+        "rarity": 4, 
+        "image": "/images/Character 03", 
+        "rate": 0 
+    },
+    { 
+        "id": "4", 
+        "name": "Character 04", 
+        "rarity": 4, 
+        "image": "/images/Character 04", 
+        "rate": 0 
+    },
+    { 
+        "id": "5", 
+        "name": "Character 05", 
+        "rarity": 3, 
+        "image": "/images/Character 05", 
+        "rate": 0 
+    },
+    { 
+        "id": "6", 
+        "name": "Character 06", 
+        "rarity": 3, 
+        "image": "/images/Character 06", 
+        "rate": 0 
+    },
+    { 
+        "id": "7", 
+        "name": "Character 07", 
+        "rarity": 3, 
+        "image": "/images/Character 07", 
+        "rate": 0 
+    },
+    { 
+        "id": "8", 
+        "name": "Character 08", 
+        "rarity": 3, 
+        "image": "/images/Character 08", 
+        "rate": 0 
+    },
+    { 
+        "id": "9", 
+        "name": "Character 09", 
+        "rarity": 3, 
+        "image": "/images/Character 09", 
+        "rate": 0 
+    },
+    { 
+        "id": "10", 
+        "name": "Character 10", 
+        "rarity": 3, 
+        "image": "/images/Character 10", 
+        "rate": 0 
+    }
+]
