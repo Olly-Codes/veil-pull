@@ -7,6 +7,8 @@ import Featured from './routes/Featured'
 import Weapon from './routes/Weapon'
 
 function App() {
+  const [pullHistory, setPullHistory] = useState([]);
+
   const FIVE_STAR_SHARE = 0.01;
   const FOUR_STAR_SHARE = 0.5;
   const THREE_STAR_SHARE = 0.75;
@@ -28,11 +30,33 @@ function App() {
     return newData;
   }
 
+  const handlePull = (data) => {
+    let rndNum = Math.random();
+
+    for (const item of data) {
+      rndNum = rndNum - item.rate;
+
+      if (rndNum <= 0) {
+        setPullHistory(prevHistory => [ ...prevHistory, item]);
+        return;
+      }
+    }
+  }
+
+  console.log(pullHistory)
+
   return (
     <main className="app-content">
       <Header />
       <Routes>
-        <Route path="/" element={<Permanent handleRateDistribution={handleRateDistribution} />} />
+        <Route path="/" 
+          element={
+            <Permanent 
+              handleRateDistribution={handleRateDistribution}
+              handlePull={handlePull} 
+            />
+          } 
+        />
         <Route path="/featured-veil" element={<Featured />} />
         <Route path="/weapon-veil" element={<Weapon />} />
       </Routes>
