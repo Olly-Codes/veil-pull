@@ -8,6 +8,7 @@ import Weapon from './routes/Weapon'
 
 function App() {
   const [pullHistory, setPullHistory] = useState([]);
+  const [currency, setCurrency] = useState([100]);
 
   const FIVE_STAR_SHARE = 0.01;
   const FOUR_STAR_SHARE = 0.5;
@@ -31,6 +32,7 @@ function App() {
   }
 
   const handlePull = (data) => {
+    if (currency <= 0) return;
     let rndNum = Math.random();
 
     for (const item of data) {
@@ -38,6 +40,7 @@ function App() {
 
       if (rndNum <= 0) {
         setPullHistory(prevHistory => [ ...prevHistory, item]);
+        setCurrency(prevCurrency => prevCurrency - 1);
         return;
       }
     }
@@ -47,7 +50,7 @@ function App() {
 
   return (
     <main className="app-content">
-      <Header />
+      <Header currency={currency}/>
       <Routes>
         <Route path="/" 
           element={

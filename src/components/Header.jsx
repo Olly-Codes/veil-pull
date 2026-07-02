@@ -1,4 +1,4 @@
-const Header = () => {
+const Header = ({ currency }) => {
     return (
         <header className="header-content">
             <div className="logo-wrapper">
@@ -10,8 +10,8 @@ const Header = () => {
             <div className="currency-wrapper">
                 <ul className="currency-btn-wrapper">
                     <li className="currency">
-                        0
-                        <span className="add-icon"></span>
+                        {currency}
+                        <span className="add-icon">+</span>
                     </li>
                     <li className="btn-close">x</li>
                 </ul>
