@@ -68,8 +68,24 @@ function App() {
             />
           } 
         />
-        <Route path="/featured-veil" element={<Featured />} />
-        <Route path="/weapon-veil" element={<Weapon />} />
+        <Route path="/featured-veil" 
+          element={
+            <Featured
+              handleRateDistribution={handleRateDistribution}
+              handlePull={handlePull}
+              handleMultiPull={handleMultiPull} 
+            />
+          } 
+        />
+        <Route path="/weapon-veil" 
+          element={
+            <Weapon
+              handleRateDistribution={handleRateDistribution}
+              handlePull={handlePull}
+              handleMultiPull={handleMultiPull} 
+            />
+          } 
+        />
       </Routes>
       <SideBar />
     </main>

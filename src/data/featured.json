@@ -1,0 +1,72 @@
+[
+    { 
+        "id": "1", 
+        "name": "Featured Character 01", 
+        "rarity": 5, 
+        "image": "/images/Featured Character 01", 
+        "rate": 0 
+    },
+    { 
+        "id": "2", 
+        "name": "Featured Character 02", 
+        "rarity": 4, 
+        "image": "/images/Featured Character 02", 
+        "rate": 0 
+    },
+    { 
+        "id": "3", 
+        "name": "Featured Character 03", 
+        "rarity": 4, 
+        "image": "/images/Featured Character 03", 
+        "rate": 0 
+    },
+    { 
+        "id": "4", 
+        "name": "Featured Character 04", 
+        "rarity": 4, 
+        "image": "/images/Featured Character 04", 
+        "rate": 0 
+    },
+    { 
+        "id": "5", 
+        "name": "Featured Character 05", 
+        "rarity": 3, 
+        "image": "/images/Featured Character 05", 
+        "rate": 0 
+    },
+    { 
+        "id": "6", 
+        "name": "Featured Character 06", 
+        "rarity": 3, 
+        "image": "/images/Featured Character 06", 
+        "rate": 0 
+    },
+    { 
+        "id": "7", 
+        "name": "Featured Character 07", 
+        "rarity": 3, 
+        "image": "/images/Featured Character 07", 
+        "rate": 0 
+    },
+    { 
+        "id": "8", 
+        "name": "Featured Character 08", 
+        "rarity": 3, 
+        "image": "/images/Featured Character 08", 
+        "rate": 0 
+    },
+    { 
+        "id": "9", 
+        "name": "Featured Character 09", 
+        "rarity": 3, 
+        "image": "/images/Featured Character 09", 
+        "rate": 0 
+    },
+    { 
+        "id": "10", 
+        "name": "Featured Character 10", 
+        "rarity": 3, 
+        "image": "/images/Featured Character 10", 
+        "rate": 0 
+    }
+]

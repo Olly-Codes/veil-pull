@@ -1,0 +1,72 @@
+[
+    { 
+        "id": "1", 
+        "name": "Weapon 01", 
+        "rarity": 5, 
+        "image": "/images/Weapon 01", 
+        "rate": 0 
+    },
+    { 
+        "id": "2", 
+        "name": "Weapon 02", 
+        "rarity": 4, 
+        "image": "/images/Weapon 02", 
+        "rate": 0 
+    },
+    { 
+        "id": "3", 
+        "name": "Weapon 03", 
+        "rarity": 4, 
+        "image": "/images/Weapon 03", 
+        "rate": 0 
+    },
+    { 
+        "id": "4", 
+        "name": "Weapon 04", 
+        "rarity": 4, 
+        "image": "/images/Weapon 04", 
+        "rate": 0 
+    },
+    { 
+        "id": "5", 
+        "name": "Weapon 05", 
+        "rarity": 3, 
+        "image": "/images/Weapon 05", 
+        "rate": 0 
+    },
+    { 
+        "id": "6", 
+        "name": "Weapon 06", 
+        "rarity": 3, 
+        "image": "/images/Weapon 06", 
+        "rate": 0 
+    },
+    { 
+        "id": "7", 
+        "name": "Weapon 07", 
+        "rarity": 3, 
+        "image": "/images/Weapon 07", 
+        "rate": 0 
+    },
+    { 
+        "id": "8", 
+        "name": "Weapon 08", 
+        "rarity": 3, 
+        "image": "/images/Weapon 08", 
+        "rate": 0 
+    },
+    { 
+        "id": "9", 
+        "name": "Weapon 09", 
+        "rarity": 3, 
+        "image": "/images/Weapon 09", 
+        "rate": 0 
+    },
+    { 
+        "id": "10", 
+        "name": "Weapon 10", 
+        "rarity": 3, 
+        "image": "/images/Weapon 10", 
+        "rate": 0 
+    }
+]
