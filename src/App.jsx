@@ -7,11 +7,32 @@ import Featured from './routes/Featured'
 import Weapon from './routes/Weapon'
 
 function App() {
+  const FIVE_STAR_SHARE = 0.01;
+  const FOUR_STAR_SHARE = 0.5;
+  const THREE_STAR_SHARE = 0.75;
+
+  const handleRateDistribution = (data) => {
+    const fiveStarRate = FIVE_STAR_SHARE / data.filter((item) => item.rarity === 5).length;
+    const fourStarRate = (1 * FOUR_STAR_SHARE) / data.filter((item) => item.rarity === 4).length;
+    const threeStarRate = (1 * THREE_STAR_SHARE) / data.filter((item) => item.rarity === 3).length;
+
+    const newData = data.map((item) => {
+      if (item.rarity === 4) {
+        return { ...item, rate: fourStarRate }
+      } else if (item.rarity === 3) {
+        return { ...item, rate: threeStarRate }
+      }
+      return { ...item, rate: fiveStarRate };
+    });
+
+    return newData;
+  }
+
   return (
     <main className="app-content">
       <Header />
       <Routes>
-        <Route path="/" element={<Permanent />} />
+        <Route path="/" element={<Permanent handleRateDistribution={handleRateDistribution} />} />
         <Route path="/featured-veil" element={<Featured />} />
         <Route path="/weapon-veil" element={<Weapon />} />
       </Routes>
