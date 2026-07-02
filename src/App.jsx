@@ -46,6 +46,13 @@ function App() {
     }
   }
 
+  const handleMultiPull = (data) => {
+    if (currency < 10) return;
+
+    for (let i = 0; i < 10; i++) {
+      handlePull(data);
+    }
+  }
   console.log(pullHistory)
 
   return (
@@ -56,7 +63,8 @@ function App() {
           element={
             <Permanent 
               handleRateDistribution={handleRateDistribution}
-              handlePull={handlePull} 
+              handlePull={handlePull}
+              handleMultiPull={handleMultiPull} 
             />
           } 
         />
