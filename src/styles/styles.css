@@ -160,7 +160,8 @@ a.active {
     grid-template-rows: auto 1fr 150px;
 }
 
-.permanent-title, .featured-title {
+.permanent-title, .featured-title,
+.weapon-title {
     width: 100%;
     padding-top: 40px;
     margin-bottom: 20px;
@@ -170,16 +171,19 @@ a.active {
     justify-content: center;
 }
 
-.permanent-title h1, .featured-title h1 {
+.permanent-title h1, .featured-title h1,
+.weapon-title h1 {
     color: var(--light-grey);
 }
 
-.permanent-text p, .featured-text p {
+.permanent-text p, .featured-text p,
+.weapon-text p {
     font-size: 1.5rem;
     width: 450px;
 }
 
-.permanent-text p span, .featured-text p span {
+.permanent-text p span, .featured-text p span,
+.weapon-text p span {
     color: var(--light-grey);
 }
 
