@@ -6,7 +6,7 @@ const SideBar = () => {
             <div className="logo-wrapper">
                 <p>
                     <span className="logo-icon"></span>
-                    Veils
+                    Veil
                 </p>
             </div>
             <div className="events-wrapper">
