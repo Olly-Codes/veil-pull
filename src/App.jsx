@@ -8,16 +8,30 @@ import Weapon from './routes/Weapon'
 
 function App() {
   const [pullHistory, setPullHistory] = useState([]);
-  const [currency, setCurrency] = useState([100]);
+  const [currency, setCurrency] = useState([500]);
+  const [pityCounter, setPityCounter] = useState(0);
 
-  const FIVE_STAR_SHARE = 0.01;
-  const FOUR_STAR_SHARE = 0.5;
-  const THREE_STAR_SHARE = 0.75;
+  
+  const PITY = 80;
+  const isAdjusted = pityCounter > PITY;
+  const RATE_RATIOS = {
+    base: { fiveStarRatio: 0.01, fourStarRatio: 0.3, threeStarRatio: 0.69 },
+    pity: { fiveStarRatio: 0.8, fourStarRatio: 0.1, threeStarRatio: 0.61 },
+  }
+  console.log(isAdjusted)
 
   const handleRateDistribution = (data) => {
-    const fiveStarRate = FIVE_STAR_SHARE / data.filter((item) => item.rarity === 5).length;
-    const fourStarRate = (1 * FOUR_STAR_SHARE) / data.filter((item) => item.rarity === 4).length;
-    const threeStarRate = (1 * THREE_STAR_SHARE) / data.filter((item) => item.rarity === 3).length;
+    let { fiveStarRatio, fourStarRatio, threeStarRatio } = RATE_RATIOS.base;
+
+    if (!isAdjusted && pityCounter >= PITY) {
+      ({ fiveStarRatio, fourStarRatio, threeStarRatio } = RATE_RATIOS.pity);
+    } else if (isAdjusted) {
+      ({ fiveStarRatio, fourStarRatio, threeStarRatio } = RATE_RATIOS.pity);
+    }
+
+    const fiveStarRate = fiveStarRatio / data.filter((item) => item.rarity === 5).length;
+    const fourStarRate = (1 * fourStarRatio) / data.filter((item) => item.rarity === 4).length;
+    const threeStarRate = (1 * threeStarRatio) / data.filter((item) => item.rarity === 3).length;
 
     const newData = data.map((item) => {
       if (item.rarity === 4) {
@@ -39,6 +53,13 @@ function App() {
       rndNum = rndNum - item.rate;
 
       if (rndNum <= 0) {
+        if (item.rarity !== 5) {
+          setPityCounter(prevPityCounter => prevPityCounter + 1);
+        }
+
+        if (item.rarity === 5) {
+          setPityCounter(0);
+        }
         setPullHistory(prevHistory => [ ...prevHistory, item]);
         setCurrency(prevCurrency => prevCurrency - 1);
         return;
@@ -53,7 +74,8 @@ function App() {
       handlePull(data);
     }
   }
-  console.log(pullHistory)
+  console.log(pullHistory);
+  console.log(`Pity Counter: ${pityCounter}`);
 
   return (
     <main className="app-content">
