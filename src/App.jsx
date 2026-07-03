@@ -5,6 +5,7 @@ import { Route, Routes } from 'react-router'
 import Permanent from './routes/Permanent'
 import Featured from './routes/Featured'
 import Weapon from './routes/Weapon'
+import "./styles/styles.css"
 
 function App() {
   const [pullHistory, setPullHistory] = useState([]);
@@ -73,8 +74,6 @@ function App() {
       handlePull(data);
     }
   }
-  console.log(pullHistory);
-  console.log(`Pity Counter: ${pityCounter}`);
 
   return (
     <main className="app-content">
