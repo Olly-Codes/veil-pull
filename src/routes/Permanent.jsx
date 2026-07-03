@@ -7,7 +7,14 @@ const Permanent = ({ handleRateDistribution, handlePull, handleMultiPull }) => {
 
     return (
         <section className="permanent-section">
-            <h1>Permanent Section</h1>
+            <div className="permanent-title">
+                <h1>Character Permanent Veil</h1>
+                <h2>Some sub text</h2>
+            </div>
+            <div className="permanent-text">
+                <p>Every <span>10</span> Veils might guarantee a 4-star or above item.</p>
+                <p>A 5-star Character is guaranted within <span>80</span> Veils</p>
+            </div>
             <Footer 
                 bannerData={bannerData}
                 handlePull={handlePull}

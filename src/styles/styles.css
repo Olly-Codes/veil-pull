@@ -16,6 +16,7 @@
   --light-red: #f0997b;
   --grey: #444441;
   --light-grey: #b4b2a9;
+  --light-grey-hover: #adaca4;
 }
 
 /* ----- APP */
@@ -143,10 +144,63 @@
     font-size: 0.8rem;
 }
 
+a.active {
+    transform: translateY(-5px)
+}
+
 /* ----- SECTION */
 .permanent-section, .featured-section,
 .weapon-section {
     grid-column: 2 / span 5;
     grid-row: 2;
-    background-color: green;
+    padding-left: 40px;
+
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr 150px;
+}
+
+.permanent-title {
+    width: 100%;
+    padding-top: 40px;
+    margin-bottom: 20px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.permanent-title h1 {
+    color: var(--light-grey);
+}
+
+.permanent-text p {
+    font-size: 1.5rem;
+    width: 450px;
+}
+
+.permanent-text p span {
+    color: var(--light-grey);
+}
+
+/* ----- FOOTER */
+.pull-btn-wrapper {
+    width: 100%;
+
+    display: flex;
+    gap: 20px;
+    justify-content: end;
+    padding-right: 200px;
+}
+
+.pull-btn-wrapper button {
+    border: none;
+    cursor: pointer;
+    clip-path: polygon(16px 0, 100% 0, 100% calc(100% - 16px), calc(100% - 16px) 100%, 0 100%, 0 16px);
+    padding: 13px 28px 14px 36px;
+    background-color: var(--light-grey);
+}
+
+.pull-btn-wrapper button:hover {
+    background-color: var(--light-grey-hover);
 }
