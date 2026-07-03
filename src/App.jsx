@@ -8,7 +8,7 @@ import Weapon from './routes/Weapon'
 
 function App() {
   const [pullHistory, setPullHistory] = useState([]);
-  const [currency, setCurrency] = useState([500]);
+  const [currency, setCurrency] = useState(500);
   const [pityCounter, setPityCounter] = useState(0);
 
   
@@ -18,7 +18,6 @@ function App() {
     base: { fiveStarRatio: 0.01, fourStarRatio: 0.3, threeStarRatio: 0.69 },
     pity: { fiveStarRatio: 0.8, fourStarRatio: 0.1, threeStarRatio: 0.61 },
   }
-  console.log(isAdjusted)
 
   const handleRateDistribution = (data) => {
     let { fiveStarRatio, fourStarRatio, threeStarRatio } = RATE_RATIOS.base;
