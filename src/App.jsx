@@ -76,39 +76,45 @@ function App() {
   }
 
   return (
-    <main className="app-content">
-      <Header currency={currency}/>
-      <Routes>
-        <Route path="/" 
-          element={
-            <Permanent 
-              handleRateDistribution={handleRateDistribution}
-              handlePull={handlePull}
-              handleMultiPull={handleMultiPull} 
-            />
-          } 
-        />
-        <Route path="/featured-banner" 
-          element={
-            <Featured
-              handleRateDistribution={handleRateDistribution}
-              handlePull={handlePull}
-              handleMultiPull={handleMultiPull} 
-            />
-          } 
-        />
-        <Route path="/weapon-banner" 
-          element={
-            <Weapon
-              handleRateDistribution={handleRateDistribution}
-              handlePull={handlePull}
-              handleMultiPull={handleMultiPull} 
-            />
-          } 
-        />
-      </Routes>
-      <SideBar />
-    </main>
+    <div className="banner-container">
+      <div className="banner-backdrop"></div>
+      <div className="banner-vignette"></div>
+      <div className="banner-bottom-fade"></div>
+      <div className="banner-tint"></div>
+      <main className="app-content">
+        <Header currency={currency}/>
+        <Routes>
+          <Route path="/" 
+            element={
+              <Permanent 
+                handleRateDistribution={handleRateDistribution}
+                handlePull={handlePull}
+                handleMultiPull={handleMultiPull} 
+              />
+            } 
+          />
+          <Route path="/featured-banner" 
+            element={
+              <Featured
+                handleRateDistribution={handleRateDistribution}
+                handlePull={handlePull}
+                handleMultiPull={handleMultiPull} 
+              />
+            } 
+          />
+          <Route path="/weapon-banner" 
+            element={
+              <Weapon
+                handleRateDistribution={handleRateDistribution}
+                handlePull={handlePull}
+                handleMultiPull={handleMultiPull} 
+              />
+            } 
+          />
+        </Routes>
+        <SideBar />
+      </main>
+    </div>
   );
 };
 
