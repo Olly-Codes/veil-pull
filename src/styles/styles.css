@@ -81,14 +81,8 @@
     height: 100vh;
 
     display: grid;
-    grid-template-columns: repeat(6, 1fr);
+    grid-template-columns: 400px repeat(5, 1fr);
     grid-template-rows: 80px 1fr;
-
-    /* background-image: url('/src/assets/images/wuwa.jpg');
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: cover; */
-
 }
 
 
@@ -191,7 +185,7 @@
 
 .nav-link {
     display: block;
-    width: 220px;
+    width: 300px;
     height: 120px;
     background-color: var(--deep-purple);
     text-decoration: none;
