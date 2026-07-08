@@ -31,6 +31,7 @@
     position: absolute;
     inset: 0;
     background-image: url("/public/assets/images/wuwa.jpg");
+    background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
     filter: brightness(0.75) saturate(0.9);
@@ -197,6 +198,22 @@
     color: var(--light-grey);
     border: 5px solid var(--light-grey);
     transition: all .2s ease;
+
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.nav-link-one {
+    background-image: url("/public/assets/images/huTao.jpg"); 
+}
+
+.nav-link-two {
+    background-image: url("/public/assets/images/raiden-stare.png");
+}
+
+.nav-link-three {
+    background-image: url("/public/assets/images/raiden.png");
 }
 
 .nav-link:hover {

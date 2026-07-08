@@ -12,17 +12,17 @@ const SideBar = () => {
             <div className="events-wrapper">
                 <ul className="thumb-list">
                     <li className="tab-thumb">
-                        <NavLink className="nav-link" to="/">
+                        <NavLink className="nav-link nav-link-one" to="/">
                             <span className="nav-link-pin">Standard</span>
                         </NavLink>
                     </li>
                     <li className="tab-thumb">
-                        <NavLink className="nav-link" to="/featured-banner">
+                        <NavLink className="nav-link nav-link-two" to="/featured-banner">
                             <span className="nav-link-pin">Event</span>
                         </NavLink>
                     </li>
                     <li className="tab-thumb">
-                        <NavLink className="nav-link" to="/weapon-banner">
+                        <NavLink className="nav-link nav-link-three" to="/weapon-banner">
                             <span className="nav-link-pin">Event</span>
                         </NavLink>
                     </li>
