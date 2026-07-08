@@ -252,6 +252,8 @@ a.active {
 .permanent-title h2, .featured-title h2,
 .weapon-title h2 {
     color: #fefefe;
+    font-size: 3rem;
+    text-transform: capitalize;
 }
 
 .permanent-text p, .featured-text p,
