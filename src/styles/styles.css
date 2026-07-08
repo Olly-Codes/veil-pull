@@ -132,13 +132,15 @@
 }
 
 .currency {
+    width: 120px;
     display: flex;
     align-items: center;
+    justify-content: right;
     gap: 10px;
     color: var(--light-grey);
     background-color: var(--deep-purple);
     border: 1px solid var(--purple);
-    padding: 0px 12px 0px 14px;
+    padding: 5px 15px 5px 14px;
     border-top-left-radius: 5px;
     border-bottom-left-radius: 5px;
 }
@@ -147,17 +149,22 @@
     background-color: var(--light-grey);
     color: var(--deep-purple);
     font-size: 1.1rem;
-    padding: 0 5px 0 5px;
+    padding: 5px 10px 5px 10px;
+    border: 1px solid var(--purple);
     border-top-right-radius: 5px;
     border-bottom-right-radius: 5px;
     cursor: pointer;
 }
 
 .btn-close {
-    font-size: 1.2rem;
+    font-size: 2rem;
     font-weight: bold;
     color: var(--light-grey);
     cursor: pointer;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 /* ----- SIDEBAR */

@@ -12,7 +12,7 @@ const Header = ({ currency }) => {
                         </div>
                     </li>
                     <li className="btn-close">
-                        <p>X</p>
+                        <p>&#10006;</p>
                     </li>
                 </ul>
             </div>
