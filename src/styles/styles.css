@@ -249,7 +249,8 @@ a.active {
     color: var(--light-grey);
 }
 
-.permanent-title h2 {
+.permanent-title h2, .featured-title h2,
+.weapon-title h2 {
     color: #fefefe;
 }
 
@@ -276,6 +277,7 @@ a.active {
 }
 
 .pull-btn-wrapper button {
+    width: 200px;
     border: none;
     cursor: pointer;
     clip-path: polygon(16px 0, 100% 0, 100% calc(100% - 16px), calc(100% - 16px) 100%, 0 100%, 0 16px);
