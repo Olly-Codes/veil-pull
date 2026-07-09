@@ -1,72 +1,72 @@
 [
     { 
         "id": "1", 
-        "name": "Featured Character 01", 
+        "name": "Raiden Shogun", 
         "rarity": 5, 
-        "image": "/images/Featured Character 01", 
+        "image": "/assets/images/featured/raiden.png", 
         "rate": 0 
     },
     { 
         "id": "2", 
-        "name": "Featured Character 02", 
+        "name": "Camellya", 
         "rarity": 4, 
-        "image": "/images/Featured Character 02", 
+        "image": "/assets/images/featured/camellya.png", 
         "rate": 0 
     },
     { 
         "id": "3", 
-        "name": "Featured Character 03", 
+        "name": "Arlecchino", 
         "rarity": 4, 
-        "image": "/images/Featured Character 03", 
+        "image": "/assets/images/featured/arlecchino.png", 
         "rate": 0 
     },
     { 
         "id": "4", 
-        "name": "Featured Character 04", 
+        "name": "Cantarella", 
         "rarity": 4, 
-        "image": "/images/Featured Character 04", 
+        "image": "/assets/images/featured/cantarella.png", 
         "rate": 0 
     },
     { 
         "id": "5", 
-        "name": "Featured Character 05", 
+        "name": "Zhongli", 
         "rarity": 3, 
-        "image": "/images/Featured Character 05", 
+        "image": "/assets/images/featured/zhongli.png", 
         "rate": 0 
     },
     { 
         "id": "6", 
-        "name": "Featured Character 06", 
+        "name": "A random Nezuko", 
         "rarity": 3, 
-        "image": "/images/Featured Character 06", 
+        "image": "/assets/images/featured/nezuko.png", 
         "rate": 0 
     },
     { 
         "id": "7", 
-        "name": "Featured Character 07", 
+        "name": "Hu Tao", 
         "rarity": 3, 
-        "image": "/images/Featured Character 07", 
+        "image": "/assets/images/featured/hu-tao.png", 
         "rate": 0 
     },
     { 
         "id": "8", 
-        "name": "Featured Character 08", 
+        "name": "Kafka", 
         "rarity": 3, 
-        "image": "/images/Featured Character 08", 
+        "image": "/assets/images/featured/kafka.png", 
         "rate": 0 
     },
-    { 
+    {
         "id": "9", 
-        "name": "Featured Character 09", 
+        "name": "Black Swan", 
         "rarity": 3, 
-        "image": "/images/Featured Character 09", 
+        "image": "/assets/images/featured/black-swan.png", 
         "rate": 0 
     },
     { 
         "id": "10", 
-        "name": "Featured Character 10", 
+        "name": "Magic Girl: Kiana Kaslana", 
         "rarity": 3, 
-        "image": "/images/Featured Character 10", 
+        "image": "/assets/images/featured/magic-girl-kiana.png", 
         "rate": 0 
     }
 ]
