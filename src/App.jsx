@@ -6,11 +6,14 @@ import Permanent from './routes/Permanent'
 import Featured from './routes/Featured'
 import Weapon from './routes/Weapon'
 import "./styles/styles.css"
+import PullResultsModal from './components/PullResultsModal'
 
 function App() {
   const [pullHistory, setPullHistory] = useState([]);
   const [currency, setCurrency] = useState(500);
   const [pityCounter, setPityCounter] = useState(0);
+  const [currentResults, setCurrentResults] = useState([]);
+  const [showResults, setShowResults] = useState(false);
 
   
   const PITY = 80;
@@ -62,17 +65,30 @@ function App() {
         }
         setPullHistory(prevHistory => [ ...prevHistory, item]);
         setCurrency(prevCurrency => prevCurrency - 1);
-        return;
+        return item;
       }
+    }
+  }
+
+  const handleSinglePull = (data) => {
+    const result = handlePull(data);
+    
+    if(result) {
+      setCurrentResults([result]);
+      setShowResults(true);
     }
   }
 
   const handleMultiPull = (data) => {
     if (currency < 10) return;
 
+    const results = [];
     for (let i = 0; i < 10; i++) {
-      handlePull(data);
+      const result = handlePull(data);
+      if (result) results.push(result);
     }
+    setCurrentResults(results);
+    setShowResults(true);
   }
 
   return (
@@ -88,7 +104,7 @@ function App() {
             element={
               <Permanent 
                 handleRateDistribution={handleRateDistribution}
-                handlePull={handlePull}
+                handlePull={handleSinglePull}
                 handleMultiPull={handleMultiPull} 
               />
             } 
@@ -97,7 +113,7 @@ function App() {
             element={
               <Featured
                 handleRateDistribution={handleRateDistribution}
-                handlePull={handlePull}
+                handlePull={handleSinglePull}
                 handleMultiPull={handleMultiPull} 
               />
             } 
@@ -106,7 +122,7 @@ function App() {
             element={
               <Weapon
                 handleRateDistribution={handleRateDistribution}
-                handlePull={handlePull}
+                handlePull={handleSinglePull}
                 handleMultiPull={handleMultiPull} 
               />
             } 
