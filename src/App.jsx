@@ -98,6 +98,12 @@ function App() {
       <div className="banner-bottom-fade"></div>
       <div className="banner-tint"></div>
       <main className="app-content">
+        {showResults && (
+          <PullResultsModal
+            results={currentResults}
+            onClose={() => setShowResults(false)}
+          />
+        )}
         <Header currency={currency}/>
         <Routes>
           <Route path="/" 
