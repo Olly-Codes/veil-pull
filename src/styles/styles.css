@@ -17,6 +17,13 @@
   --grey: #444441;
   --light-grey: #b4b2a9;
   --light-grey-hover: #adaca4;
+  --gold: #ffd700;
+}
+
+/* ----- ANIMATIONS */
+@keyframes cardReveal {
+    from { opacity: 0; transform: scale(0.7) translateY(20px); }
+    to { opacity: 1; transform: scale(1) translateY(0); }
 }
 
 /* ----- BANNER */
@@ -73,6 +80,77 @@
     );
     mix-blend-mode: overlay;
     z-index: -1;
+}
+
+/* ----- MODAL */
+.results-overlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.85);
+    z-index: 100;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.results-panel {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+}
+
+.results-wrapper {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.result-card {
+    width: 250px;
+    height: 300px;
+    border-radius: 5px;
+
+    opacity: 0;
+    animation: cardReveal 0.4s ease forwards;
+    color: var(--light-grey);
+
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 250px auto;
+}
+
+.results-img-wrapper {
+    width: 100%;
+    height: 250px;
+}
+
+.results-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.results-wrapper p {
+    width: 100%;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.rarity-5 {
+    border: 3px solid var(--gold);
+}
+
+.rarity-4 {
+    border: 3px solid var(--light-purple);
+}
+
+.rarity-3 {
+    border: 3px solid var(--light-grey);
 }
 
 /* ----- APP */
@@ -199,15 +277,15 @@
 }
 
 .nav-link-one {
-    background-image: url("/public/assets/images/huTao.jpg"); 
+    background-image: url("/public/assets/images/standard/huTao.jpg"); 
 }
 
 .nav-link-two {
-    background-image: url("/public/assets/images/raiden-stare.png");
+    background-image: url("/public/assets/images/featured/raiden-stare.png");
 }
 
 .nav-link-three {
-    background-image: url("/public/assets/images/raiden.png");
+    background-image: url("/public/assets/images/weapon/raiden.png");
 }
 
 .nav-link:hover {
@@ -289,7 +367,7 @@ a.active {
     padding-right: 200px;
 }
 
-.pull-btn-wrapper button {
+.pull-btn-wrapper button, .close-modal-btn {
     width: 200px;
     border: none;
     cursor: pointer;

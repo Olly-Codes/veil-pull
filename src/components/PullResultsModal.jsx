@@ -10,7 +10,9 @@ const PullResultsModal = ({ results, onClose }) => {
                             className={`result-card rarity-${item.rarity}`}
                             style={{ animationDelay: `${i * 0.1}s`}}
                         >
-                           <img src={item.image} alt={item.name} />
+                           <div className="results-img-wrapper">
+                                <img src={item.image} alt={item.name} />
+                           </div>
                            <p>{item.name}</p> 
                         </div>
                     ))}
