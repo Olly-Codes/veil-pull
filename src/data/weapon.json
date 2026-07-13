@@ -1,72 +1,72 @@
 [
     { 
         "id": "1", 
-        "name": "Weapon 01", 
+        "name": "Engulfing Lightning", 
         "rarity": 5, 
-        "image": "/images/Weapon 01", 
+        "image": "/assets/images/weapon/engulfing-lightning.png", 
         "rate": 0 
     },
     { 
         "id": "2", 
-        "name": "Weapon 02", 
+        "name": "Red Spring", 
         "rarity": 4, 
-        "image": "/images/Weapon 02", 
+        "image": "/assets/images/weapon/red-spring.png", 
         "rate": 0 
     },
     { 
         "id": "3", 
-        "name": "Weapon 03", 
+        "name": "Crimson Moon's Semblance", 
         "rarity": 4, 
-        "image": "/images/Weapon 03", 
+        "image": "/assets/images/weapon/crimson-moons-semblance.png", 
         "rate": 0 
     },
     { 
         "id": "4", 
-        "name": "Weapon 04", 
+        "name": "Lethean Elixir", 
         "rarity": 4, 
-        "image": "/images/Weapon 04", 
+        "image": "/assets/images/weapon/lethean-elixir.png", 
         "rate": 0 
     },
     { 
         "id": "5", 
-        "name": "Weapon 05", 
+        "name": "Vortex Vanquisher", 
         "rarity": 3, 
-        "image": "/images/Weapon 05", 
+        "image": "/assets/images/weapon/vortex-vanquisher.png", 
         "rate": 0 
     },
     { 
         "id": "6", 
-        "name": "Weapon 06", 
+        "name": "Nichirin Blade (A Random One)", 
         "rarity": 3, 
-        "image": "/images/Weapon 06", 
+        "image": "/assets/images/weapon/nichirin-blade.png", 
         "rate": 0 
     },
     { 
         "id": "7", 
-        "name": "Weapon 07", 
+        "name": "Staff of Homa", 
         "rarity": 3, 
-        "image": "/images/Weapon 07", 
+        "image": "/assets/images/weapon/staff-of-homa.png", 
         "rate": 0 
     },
     { 
         "id": "8", 
-        "name": "Weapon 08", 
+        "name": "Patience Is All You Need", 
         "rarity": 3, 
-        "image": "/images/Weapon 08", 
+        "image": "/assets/images/weapon/patience-is-all-you-need.png", 
         "rate": 0 
     },
-    { 
+    {
         "id": "9", 
-        "name": "Weapon 09", 
+        "name": "Reforged Remembrance", 
         "rarity": 3, 
-        "image": "/images/Weapon 09", 
+        "image": "/assets/images/weapon/reforged-remembrance.png", 
         "rate": 0 
     },
     { 
         "id": "10", 
-        "name": "Weapon 10", 
+        "name": "Vermilion Knight: Vasilisa", 
         "rarity": 3, 
-        "image": "/images/Weapon 10", 
+        "image": "/assets/images/weapon/vermilion-knight-vasilisa.png", 
         "rate": 0 
     }
 ]
