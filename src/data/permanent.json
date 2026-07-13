@@ -1,72 +1,72 @@
 [
     { 
         "id": "1", 
-        "name": "Character 01", 
+        "name": "The Unconditional Yes", 
         "rarity": 5, 
-        "image": "/images/Character 01", 
+        "image": "/assets/images/standard/unconditional-yes.png", 
         "rate": 0 
     },
     { 
         "id": "2", 
-        "name": "Character 02", 
+        "name": "Ask Me Anything Coupon", 
         "rarity": 4, 
-        "image": "/images/Character 02", 
+        "image": "/assets/images/standard/ask-me-anything.png", 
         "rate": 0 
     },
     { 
         "id": "3", 
-        "name": "Character 03", 
+        "name": "Summon Me Voucher", 
         "rarity": 4, 
-        "image": "/images/Character 03", 
+        "image": "/assets/images/standard/summon-me.png", 
         "rate": 0 
     },
     { 
         "id": "4", 
-        "name": "Character 04", 
+        "name": "You Pick the Game Night", 
         "rarity": 4, 
-        "image": "/images/Character 04", 
+        "image": "/assets/images/standard/pick-the-game-night.png", 
         "rate": 0 
     },
     { 
         "id": "5", 
-        "name": "Character 05", 
+        "name": "Rant Absorption Shield", 
         "rarity": 3, 
-        "image": "/images/Character 05", 
+        "image": "/assets/images/standard/rant-shield.png", 
         "rate": 0 
     },
     { 
         "id": "6", 
-        "name": "Character 06", 
+        "name": "One (1) Meme, Curated With care", 
         "rarity": 3, 
-        "image": "/images/Character 06", 
+        "image": "/assets/images/standard/curated-meme.png", 
         "rate": 0 
     },
     { 
         "id": "7", 
-        "name": "Character 07", 
+        "name": "Voice Note Roulette", 
         "rarity": 3, 
-        "image": "/images/Character 07", 
+        "image": "/assets/images/standard/voice-note-roulette.png", 
         "rate": 0 
     },
     { 
         "id": "8", 
-        "name": "Character 08", 
+        "name": "Certified Hype Squad Membership", 
         "rarity": 3, 
-        "image": "/images/Character 08", 
+        "image": "/assets/images/standard/hype-squad.png", 
         "rate": 0 
     },
     { 
         "id": "9", 
-        "name": "Character 09", 
+        "name": "Congratulations, You Get Nothing", 
         "rarity": 3, 
-        "image": "/images/Character 09", 
+        "image": "/assets/images/standard/nothing.png", 
         "rate": 0 
     },
     { 
         "id": "10", 
-        "name": "Character 10", 
+        "name": "Emergency Distraction Deployment", 
         "rarity": 3, 
-        "image": "/images/Character 10", 
+        "image": "/assets/images/standard/emergency-distraction.png", 
         "rate": 0 
     }
 ]
