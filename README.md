@@ -1,16 +1,55 @@
-# React + Vite
+# Veil Pull
+A React-based gacha pull simulator inspired by Wuthering Waves, featuring weighted random selection, a pity system (very generous), and multiple independent banners.
+<br>
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Live Preview: offline
 
-Currently, two official plugins are available:
+## Overview
+Veil Pull simulates the gacha pull mechanics found in games like Wuthering Waves and Genshin Impact. Users can pull from three independent banners: a permanent standard banner and two limited-time event banners. Every pull is recorded to a running history as well that can be viewed if needed, I never found a use for it in the end
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Home
+<img width="1920" height="967" alt="veil-pull-home" src="https://github.com/user-attachments/assets/ca45e2c5-f25b-48c4-b853-dc3577199703" />
 
-## React Compiler
+<br>
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Pull Results
+<img width="1920" height="967" alt="veil-pull-featured" src="https://github.com/user-attachments/assets/ab807672-ac84-479c-b799-24b253cf52ea" />
 
-## Expanding the ESLint configuration
+<br>
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Features
+- Three independent banners (standard (no pictures), featured character, weapon), each backed by its own JSON data pool
+- Weighted rarity distribution across 5-star, 4-star, and 3-star tiers
+- Cliff-style pity system where pull rates shift sharply once a set pity threshold is reached, guaranteeing a 5-star within a fixed number of pulls
+- Single and multi (x10) pull support
+- Animated pull results modal with staggered card reveals by rarity
+- Running pull history log
+
+## Tech Stack
+- React
+- Vite
+
+## Getting Started
+### Prerequisites
+- Node.js
+
+### Installation
+1. Clone the repo
+```bash
+git clone https://github.com/Olly-Codes/veil-pull.git
+cd veil-pull
+```
+2. Install dependencies
+```bash
+npm install
+```
+3. Start development server
+```bash
+npm run dev
+```
+
+## What I learned
+- Structuring weighted random selection so pity adjustments can swap rate distributions cleanly without duplicating pull logic
+
+## Acknowledgements
+- I do not own any of the assets, just wanted to build a simple gacha system to get more react practice
